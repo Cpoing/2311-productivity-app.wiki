@@ -8,15 +8,15 @@ This project is a study management tool that is meant to help students be produc
 
 ## **Packages:**
 
-Components
+Components <br/>
 test
 
 ## **Major Source Code Files**
 
-Components -> DueDate.java
-Components -> PomodoroTimer.java
-Components -> ScoreCounter.java
+Components -> DueDate.java <br/>
+Components -> PomodoroTimer.java <br/>
+Components -> ScoreCounter.java <br/>
 
-test -> PomodoroTimerTest.java
+test -> PomodoroTimerTest.java <br/>
 
 main directory -> App.java
