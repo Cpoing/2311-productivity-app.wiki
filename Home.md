@@ -6,12 +6,12 @@ This project is a study management tool that is meant to help students be produc
 
 ***
 
-## Packages:
+## **Packages:**
 
 Components
 test
 
-## Major Source Code Files
+## **Major Source Code Files**
 
 Components -> DueDate.java
 Components -> PomodoroTimer.java
